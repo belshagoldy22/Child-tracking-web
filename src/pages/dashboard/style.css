@@ -1,0 +1,395 @@
+
+.dashboard-page.dark-mode {
+  background: transparent;
+  color: white;
+}
+
+.dashboard-page.light-mode {
+  background: #f8fafc;
+  color: black;
+}
+
+.dashboard-header-top {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dashboard-right-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.dashboard-add-patient-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.25);
+  letter-spacing: 0.3px;
+}
+
+.dashboard-add-patient-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35);
+}
+
+.dashboard-add-patient-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 10px rgba(16, 185, 129, 0.25);
+}
+
+.dashboard-add-child-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.25);
+  letter-spacing: 0.3px;
+}
+
+.dashboard-add-child-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35);
+}
+
+.dashboard-add-child-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 10px rgba(16, 185, 129, 0.25);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.dashboard-card {
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  background: #ffffff;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #f1f5f9;
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+}
+
+.dashboard-card.dark-mode {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+.dashboard-card.clickable {
+  cursor: pointer;
+}
+
+.dashboard-card.clickable:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  border-color: transparent;
+}
+
+.dashboard-card-top-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.dashboard-card-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.dashboard-card-icon-wrapper.blue {
+  background: rgba(99, 102, 241, 0.1);
+  color: #6366f1;
+}
+
+.dashboard-card-icon-wrapper.green {
+  background: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+.dashboard-card-icon-wrapper.orange {
+  background: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+}
+
+.dashboard-card-icon-wrapper.purple {
+  background: rgba(139, 92, 246, 0.1);
+  color: #8b5cf6;
+}
+
+.dashboard-card-title {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+.dashboard-card.dark-mode .dashboard-card-title {
+  color: #cbd5e1;
+}
+
+.dashboard-card-value {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+/* Card border colors */
+.dashboard-card.border-blue::before {
+  background: #6366f1;
+}
+
+.dashboard-card.border-green::before {
+  background: #10b981;
+}
+
+.dashboard-card.border-orange::before {
+  background: #f59e0b;
+}
+
+/* Card value colors */
+.dashboard-card-value.blue {
+  color: #6366f1;
+}
+
+.dashboard-card-value.green {
+  color: #10b981;
+}
+
+.dashboard-card-value.orange {
+  color: #f59e0b;
+}
+
+.dashboard-card-value.purple {
+  color: #8b5cf6;
+}
+
+.dashboard-card.border-purple::before {
+  background: #8b5cf6;
+}
+
+/* This Week Delivered Patients Section */
+.dashboard-section {
+  margin-top: 32px;
+}
+
+.dashboard-section-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1f2937;
+  letter-spacing: -0.5px;
+}
+
+.dashboard-page.dark-mode .dashboard-section-title {
+  color: #ffffff;
+}
+
+.delivered-patients-container {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;  
+}
+
+.dashboard-page.dark-mode .delivered-patients-container {
+  background: #1f2937;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.delivered-patients-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.delivered-patients-table thead {
+  background: #e5e7eb;
+}
+
+.dashboard-page.dark-mode .delivered-patients-table thead {
+  background: #374151;
+}
+
+.delivered-patients-table th {
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 13px;
+  color: #1f2937;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #d1d5db;
+}
+
+.dashboard-page.dark-mode .delivered-patients-table th {
+  color: #ffffff;
+  border-bottom: 2px solid #4b5563;
+}
+
+.delivered-patients-table tbody tr {
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.dashboard-page.dark-mode .delivered-patients-table tbody tr {
+  border-bottom: 1px solid #374151;
+}
+
+.delivered-patients-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.dashboard-page.dark-mode .delivered-patients-table tbody tr:hover {
+  background: #374151;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.delivered-patients-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.delivered-patients-table td {
+  padding: 20px 16px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.dashboard-page.dark-mode .delivered-patients-table td {
+  color: #cbd5e1;
+}
+
+.patient-photo-small {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-page.dark-mode .patient-photo-small {
+  border-color: #4b5563;
+}
+
+.delivered-patients-table .patient-name {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.dashboard-page.dark-mode .delivered-patients-table .patient-name {
+  color: #ffffff;
+}
+
+.delivered-patients-table .diagnosis-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(239, 68, 68, 0.1);
+  color: #dc2626;
+}
+
+.dashboard-page.dark-mode .delivered-patients-table .diagnosis-badge {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+}
+
+.no-patients-message {
+  padding: 40px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  color: #64748b;
+}
+
+.dashboard-page.dark-mode .no-patients-message {
+  background: #1f2937;
+  color: #cbd5e1;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.no-patients-message p {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .dashboard-page {
+    padding: 24px 20px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .dashboard-header-top {
+    margin-bottom: 24px;
+  }
+
+  .dashboard-right-controls {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .dashboard-add-patient-btn,
+  .dashboard-add-child-btn {
+    padding: 10px 18px;
+    font-size: 13px;
+  }
+
+  .delivered-patients-container {
+    overflow-x: auto;
+  }
+
+  .delivered-patients-table {
+    min-width: 800px;
+  }
+
+  .dashboard-section-title {
+    font-size: 20px;
+  }
+}
+
+.delivered-patients-table th,
+.delivered-patients-table td {
+  white-space: nowrap;    
+}

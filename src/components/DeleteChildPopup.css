@@ -1,0 +1,194 @@
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+.popup-content {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 400px;
+  animation: slideUp 0.3s ease-out;
+}
+
+.popup-content.dark-mode {
+  background: #1f2937;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.popup-content.dark-mode .popup-header {
+  border-bottom-color: #374151;
+}
+
+.popup-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.popup-content.dark-mode .popup-title {
+  color: #ffffff;
+}
+
+.popup-close {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: #64748b;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.popup-close:hover {
+  background: #f1f5f9;
+  color: #1f2937;
+}
+
+.popup-content.dark-mode .popup-close {
+  color: #9ca3af;
+}
+
+.popup-content.dark-mode .popup-close:hover {
+  background: #374151;
+  color: #ffffff;
+}
+
+.popup-body {
+  padding: 24px;
+}
+
+.delete-message {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.delete-message p {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  color: #1f2937;
+  font-family: 'Poppins', sans-serif;
+}
+
+.popup-content.dark-mode .delete-message p {
+  color: #ffffff;
+}
+
+.child-name {
+  font-weight: 700;
+  font-size: 18px;
+  color: #6366f1 !important;
+  margin: 8px 0 !important;
+}
+
+.popup-content.dark-mode .child-name {
+  color: #818cf8 !important;
+}
+
+.warning-text {
+  font-size: 14px;
+  color: #ef4444 !important;
+  font-weight: 500;
+}
+
+.popup-content.dark-mode .warning-text {
+  color: #f87171 !important;
+}
+
+.popup-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.popup-cancel-btn {
+  padding: 12px 24px;
+  background: #f1f5f9;
+  color: #64748b;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.3px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.popup-cancel-btn:hover {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.popup-content.dark-mode .popup-cancel-btn {
+  background: #374151;
+  color: #cbd5e1;
+}
+
+.popup-content.dark-mode .popup-cancel-btn:hover {
+  background: #4b5563;
+  color: #ffffff;
+}
+
+.popup-delete-btn {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+  letter-spacing: 0.3px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.popup-delete-btn:hover {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(239, 68, 68, 0.4);
+}
+
+.popup-delete-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3);
+}
